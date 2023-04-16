@@ -12,4 +12,5 @@ Currently only one command is available it's the add_role_to. This will give a r
 The command is the following : 
 `/add_role_to [username] [role] [duration]`
 * Minimum duration is 0 and maximum is 2^31
-** 0 Meaning it will clear the role immediately
+* 0 Meaning it will clear the role immediately
+* It can be executed in any channel
