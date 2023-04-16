@@ -6,3 +6,10 @@ In the context of Discord, a temporary role is a role that is assigned to a user
 * <s>R4 may remove given role from one user</s>
 * <s>Users can select roles for Hell events to get notifications or notify other people that a specific event is happening in game</s>
 * <s>Users can get temporary roles from allowed list</s>
+
+# How it works (R4) 
+Currently only one command is available it's the add_role_to. This will give a role to selected user. Only Members with Manage Role permission are allowed to use it. In order to revoke a role set on a user you may enter a duration of 0. Will be corrected in next the version. 
+The command is the following : 
+`/add_role_to [username] [role] [duration]`
+* Minimum duration is 0 and maximum is 2^31
+** 0 Meaning it will clear the role immediately
